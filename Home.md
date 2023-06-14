@@ -1,0 +1,9 @@
+https://support.pagerduty.com/docs/change-events
+
+![image](https://github.com/im-open/pagerduty-change-events-action/assets/8923247/c44b83de-ec8f-4501-a522-f822f13cf43f)
+
+Events are added to the "Recent Changes" section.
+
+In order to send custom events, you have to use a routing key.
+https://developer.pagerduty.com/api-reference/b3A6Mjc0ODI2Ng-send-change-events-to-the-pager-duty-events-api
+
